@@ -32,3 +32,10 @@ warm_containers = "EAGER"
 
 [default.local_start_lambda.parameters]
 warm_containers = "EAGER"
+
+[ci.package.parameters]
+resolve_s3 = false
+
+[ci.deploy.parameters]
+resolve_s3 = false
+confirm_changeset = false
